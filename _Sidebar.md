@@ -1,4 +1,4 @@
-## 🖥️ funch 가이드라인
+# 🖥️ funch 가이드라인
 
 ## ⚙️ 규칙 및 컨벤션
 🐯 [그라운드 룰](https://www.notion.so/127f2d1fd66d807eaae4d52eb2be2dbf?pvs=21)
