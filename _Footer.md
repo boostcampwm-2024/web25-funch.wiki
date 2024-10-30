@@ -2,11 +2,11 @@
 
 ---
 
-[[그라운드 룰](https://www.notion.so/127f2d1fd66d807eaae4d52eb2be2dbf?pvs=21)](https://www.notion.so/127f2d1fd66d807eaae4d52eb2be2dbf?pvs=21)
+[그라운드 룰](https://www.notion.so/127f2d1fd66d807eaae4d52eb2be2dbf?pvs=21)
 
-[[Git Convention](https://www.notion.so/Git-Convention-127f2d1fd66d80f39091f1e2796fd54c?pvs=21)](https://www.notion.so/Git-Convention-127f2d1fd66d80f39091f1e2796fd54c?pvs=21)
+[Git Convention](https://www.notion.so/Git-Convention-127f2d1fd66d80f39091f1e2796fd54c?pvs=21)
 
-[[코드 Convention](https://www.notion.so/Convention-127f2d1fd66d80d9a76ee40d9e939521?pvs=21)](https://www.notion.so/Convention-127f2d1fd66d80d9a76ee40d9e939521?pvs=21)
+[코드 Convention](https://www.notion.so/Convention-127f2d1fd66d80d9a76ee40d9e939521?pvs=21)
 
 [[프로젝트 Convention](https://www.notion.so/Convention-81d89b0173654937ab6056419ee5b821?pvs=21)](https://www.notion.so/Convention-81d89b0173654937ab6056419ee5b821?pvs=21)
 
