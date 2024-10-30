@@ -14,7 +14,7 @@
 
 [이슈 & PR 템플릿](https://www.notion.so/PR-127f2d1fd66d80c785a6cf4aac40f4d8?pvs=21)
 
-### 🔑 프로젝트 기획
+### 프로젝트 기획
 
 ---
 
@@ -39,10 +39,6 @@
 [테스트](https://www.notion.so/127f2d1fd66d80e6ab1ad25fbd5390de?pvs=21)
 
 [학습 정리](https://www.notion.so/127f2d1fd66d8047b765d5a2be9034a5?pvs=21)
-
-[외부 특강 정리](https://www.notion.so/128f2d1fd66d80a9b388dbea5ddb7e1c?pvs=21)
-
-[멘토링 일지](https://www.notion.so/127f2d1fd66d80afa1a2e96f1454ce73?pvs=21)
 
 [피어세션 일지](https://www.notion.so/127f2d1fd66d80fdba39e14869a4727f?pvs=21)
 
