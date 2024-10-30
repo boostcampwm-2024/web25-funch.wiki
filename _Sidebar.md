@@ -1,7 +1,6 @@
 ## 🖥️ funch 가이드라인
 
-### ⚙️ 규칙 및 컨벤션
----
+## ⚙️ 규칙 및 컨벤션
 🐯 [그라운드 룰](https://www.notion.so/127f2d1fd66d807eaae4d52eb2be2dbf?pvs=21)
 
 🏛️ [Git Convention](https://www.notion.so/Git-Convention-127f2d1fd66d80f39091f1e2796fd54c?pvs=21)
@@ -12,10 +11,7 @@
 
 🖼️ [이슈 & PR 템플릿](https://www.notion.so/PR-127f2d1fd66d80c785a6cf4aac40f4d8?pvs=21)
 
-### 👨🏼‍💻 프로젝트 기획
-
----
-
+## 👨🏼‍💻 프로젝트 기획
 🪟 [프로젝트 구조](https://www.notion.so/127f2d1fd66d801198d3c55a0badbe8c?pvs=21)
 
 🔒 [프로젝트 아이디어](https://www.notion.so/127f2d1fd66d801d932be3cdbf6fcd3f?pvs=21)
@@ -24,10 +20,7 @@
 
 ✔️ [피그마](https://www.notion.so/127f2d1fd66d80eba745fad0b40689a9?pvs=21)
 
-### 📕 공용 문서
-
----
-
+## 📕 공용 문서
 💿 [기술 스택](https://www.notion.so/127f2d1fd66d801da166d1ca122caec2?pvs=21)
 
 🙆🏻‍♂️ [기술적 도전](https://www.notion.so/127f2d1fd66d80cbbf37c6e672321036?pvs=21)
