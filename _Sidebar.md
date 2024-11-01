@@ -12,7 +12,7 @@
 🖼️ [이슈 & PR 템플릿](https://www.notion.so/PR-127f2d1fd66d80c785a6cf4aac40f4d8?pvs=21)
 
 ## 👨🏼‍💻 프로젝트 기획
-🪟 [프로젝트 구조](https://www.notion.so/127f2d1fd66d801198d3c55a0badbe8c?pvs=21)
+📜 [프로젝트 구조](https://www.notion.so/127f2d1fd66d801198d3c55a0badbe8c?pvs=21)
 
 🔒 [프로젝트 아이디어](https://www.notion.so/127f2d1fd66d801d932be3cdbf6fcd3f?pvs=21)
 
@@ -36,6 +36,8 @@
 🧁 [개인 회고](https://www.notion.so/127f2d1fd66d8011b00ee218d9820b31?pvs=21)
 
 🎽 [참고 문서](https://www.notion.so/127f2d1fd66d80809e8af7d9687d3848?pvs=21)
+
+📈 [인프라 & ERD](https://www.notion.so/zzawang/ERD-e306601ae33341d18e82334cd03d72f0)
 
 🖲️ [Sprint Backlog](https://www.notion.so/Sprint-Backlog-251afe2a567244248b1da1cfc32178ae?pvs=21)
 
