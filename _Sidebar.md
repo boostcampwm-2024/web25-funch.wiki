@@ -31,6 +31,8 @@
 
 🍱 [학습 정리](https://www.notion.so/127f2d1fd66d8047b765d5a2be9034a5?pvs=21)
 
+🌁 [개발 일지](https://www.notion.so/zzawang/133f2d1fd66d80b8b139f4a522f95df8)
+
 🍟 [피어세션 일지](https://www.notion.so/127f2d1fd66d80fdba39e14869a4727f?pvs=21)
 
 🧁 [개인 회고](https://www.notion.so/127f2d1fd66d8011b00ee218d9820b31?pvs=21)
