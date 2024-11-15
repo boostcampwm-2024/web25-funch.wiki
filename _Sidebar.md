@@ -35,8 +35,6 @@
 
 🍟 [피어세션 일지](https://www.notion.so/127f2d1fd66d80fdba39e14869a4727f?pvs=21)
 
-🧁 [개인 회고](https://www.notion.so/127f2d1fd66d8011b00ee218d9820b31?pvs=21)
-
 🎽 [참고 문서](https://www.notion.so/127f2d1fd66d80809e8af7d9687d3848?pvs=21)
 
 📈 [인프라 & ERD](https://www.notion.so/zzawang/ERD-e306601ae33341d18e82334cd03d72f0)
