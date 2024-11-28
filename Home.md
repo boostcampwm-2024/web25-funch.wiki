@@ -1,3 +1,10 @@
+<div align="center">
+<img width="120" src="https://github.com/user-attachments/assets/1b8de292-cde6-44f1-b05b-685aa19e9a58" alt="funch logo" />
+<p><strong>FUNCH</strong></p>
+</div>
+
+<br>
+
 
 ## 🤔 우린 어떤 실시간 스트리밍 플랫폼을 만들고 싶은가?
 
