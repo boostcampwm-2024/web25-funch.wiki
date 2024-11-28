@@ -14,3 +14,13 @@
 
 <br><br>
 
+<div align="center">
+  
+|                               J067_김진영                               |                                J191_이인표                               |                                J266_최호빈                                 |                                 J279_홍정우                                 |
+| :------------------------------------------------------------------------: | :------------------------------------------------------------------------: | :------------------------------------------------------------------------: | :-------------------------------------------------------------------------: |
+|                                     BE                                     |                                     FE                                     |                                     BE                                     |                                     FE                                      |
+| <img src="https://avatars.githubusercontent.com/u/83767872?s=400&u=4c71ae06814eea5e26489d795cdb91f834f0847f&v=4" width=150> | <img src="https://avatars.githubusercontent.com/u/95832210?v=4" width=150> | <img src="https://avatars.githubusercontent.com/u/103445254?v=4" width=150> | <img src="https://avatars.githubusercontent.com/u/79641160?v=4" width=150> |
+|                   [@JYKIM317](https://github.com/JYKIM317)                   |                      [@WilleLee](https://github.com/WilleLee)                      |               [@zzawang](https://github.com/zzawang)               |                   [@HongBoogie](https://github.com/HongBoogie)                    |
+
+</div>
+
