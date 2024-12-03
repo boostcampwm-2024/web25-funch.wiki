@@ -23,8 +23,6 @@
 ## 📕 공용 문서
 💿 [기술 스택](https://www.notion.so/127f2d1fd66d801da166d1ca122caec2?pvs=21)
 
-🙆🏻‍♂️ [기술적 도전](https://www.notion.so/127f2d1fd66d80cbbf37c6e672321036?pvs=21)
-
 ☘️ [트러블 슈팅](https://www.notion.so/127f2d1fd66d80b9975ddd21a4ad3723?pvs=21)
 
 ⚡️ [테스트](https://www.notion.so/127f2d1fd66d80e6ab1ad25fbd5390de?pvs=21)
