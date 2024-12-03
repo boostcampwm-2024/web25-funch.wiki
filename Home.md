@@ -111,6 +111,7 @@
 ||[TypeORM](https://www.notion.so/TypeORM-7d9fec8d46764ce3a9fb326ee4e08b00?pvs=21)|
 ||[Jest](https://www.notion.so/Jest-fe906eb88f1d4ca5b4823ddf0ab16029?pvs=21)|
 ||[Nginx](https://www.notion.so/Nginx-3dcaaea9689e4fde89a135df7c17e3ff?pvs=21)|
+||[Redis](https://www.notion.so/zzawang/Redis-151f2d1fd66d80e28ec2f04e5b53bf1e)|
 
 <br><br>
 
