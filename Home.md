@@ -60,7 +60,7 @@
 |[액션 작성 및 라이브, 로그인 컨텍스트 세터 개선](https://www.notion.so/c7914b6f3f1a4768a47e09ac63ba1690?pvs=21)|[무중단 배포](https://www.notion.so/14bf2d1fd66d8031bf55f2498bf1d52e?pvs=21)|
 |[내 방송 페이지 3](https://www.notion.so/3-c7a395a3211c48bea5b237ff51f646d0?pvs=21)|[검색 API](https://www.notion.so/API-82a38bfdfe8440d7b07bc511629b6a67?pvs=21)|
 |[채팅 1](https://www.notion.so/1-7f68808d2d5245d08fbb7ad9542aac4d?pvs=21)|[Redis에 토큰 저장](https://www.notion.so/Redis-150f2d1fd66d80ca9930fb945f6a04ad?pvs=21)|
-|[로그인 1](https://www.notion.so/1-22c26351b6024b21963ff4e7119d1901?pvs=21)||
+|[로그인 1](https://www.notion.so/1-22c26351b6024b21963ff4e7119d1901?pvs=21)|[CLOVA Studio로 번역하기](https://www.notion.so/zzawang/CLOVA-Studio-128216a9e383497386a2a588eca8eaea)|
 |[카테고리 페이지 (`/categories`)](https://www.notion.so/categories-79c7ea9f14cb4f31955f5f99fe0a141c?pvs=21)||
 |[미니 플레이어 사용 경험 개선 1](https://www.notion.so/1-03891c5ee9ec4b1cbf4a2ead610e4548?pvs=21)||
 |[라이브 섹션에서 SSE 통신](https://www.notion.so/SSE-399bac29508f4a1496632a0588c597f1?pvs=21)||
