@@ -83,6 +83,7 @@
 |[NoFollowingLives](https://www.notion.so/NoFollowingLives-d3958f377eca45cdb350e5b386bef47c?pvs=21)||
 |[홈 RecommendedLives 클컴으로 리팩토링](https://www.notion.so/RecommendedLives-620d3a85c6d0442b83f7afaf091b3edf?pvs=21)||
 
+<br><br>
 
 ## ❗ 트러블 슈팅
 
@@ -98,6 +99,7 @@
 ||[Fetch failed](https://www.notion.so/Fetch-failed-148f2d1fd66d80ee8c03f220e40246c3?pvs=21)|
 ||[미디어 서버의 CPU 과부하로 인한 성능 저하](https://www.notion.so/CPU-eadb881d638546eabe87b75b91222c7e?pvs=21)|
 
+<br><br>
 
 ## 📕 기술 스택
 
