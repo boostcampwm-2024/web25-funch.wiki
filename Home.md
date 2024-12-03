@@ -74,7 +74,6 @@
 |[팔로잉 2](https://www.notion.so/2-d7e1634ceca543fd90c2318ffdca8adc?pvs=21)||
 |[앞으로 해야할 일](https://www.notion.so/9870f387ca6a4d1598f1edda79dc3f2d?pvs=21)||
 |[라이브 프로바이더 및 라이브 섹션 개선](https://www.notion.so/2ab92075bacc4a44b37c5d534483d4d0?pvs=21)||
-|[소켓 에러 미쳐버릴 거](https://www.notion.so/83028737f2bf4d5fb269d505f9220a68?pvs=21)||
 |[팔로잉 3](https://www.notion.so/3-c7d8728a85fe478f84612b68c71338a0?pvs=21)||
 |[토스트](https://www.notion.so/939af9b5b7c845ca86bb066804340d4b?pvs=21)||
 |[크로스 브라우징](https://www.notion.so/595b08b4a4cb481582fc2d9b12b9ec03?pvs=21)||
@@ -95,7 +94,7 @@
 |[볼륨 레인지를 위쪽에서 왔다갔다 했을 때 더블 밸류 에러 발생](https://www.notion.so/8290e909a9414f7dad653d91139045db?pvs=21)|[HLS 변환 중 원인이 식별 안되는 오류 개선](https://www.notion.so/HLS-13bf2d1fd66d8055a786d5b1c150cc23?pvs=21)|
 |[컴포넌트 리팩터링 후 이미지 추가 시 적용 안되는 문제](https://www.notion.so/c7f466f4df7649caa0f60f2b1f5dd69d?pvs=21)|[m4s 404 에러 개선](https://www.notion.so/m4s-404-13df2d1fd66d8020b4f7dcb5072e5f38?pvs=21)|
 |[서랍 content에 호버링하면 스크롤이 생기는 문제](https://www.notion.so/content-a9509ef4c9c343b9a545c818c0e142f6?pvs=21)|[네트워크 대역폭으로 인해 발생한 파싱 문제 해결](https://www.notion.so/13ef2d1fd66d80babe88c26e767d9feb?pvs=21)|
-||[Jest Test 중 Path Alias 인식 안되는 문제](https://www.notion.so/Jest-Test-Path-Alias-104d3f50c20045d191e24f3ff598b5e0?pvs=21)|
+|[소켓 에러 미쳐버릴 거](https://www.notion.so/83028737f2bf4d5fb269d505f9220a68?pvs=21)|[Jest Test 중 Path Alias 인식 안되는 문제](https://www.notion.so/Jest-Test-Path-Alias-104d3f50c20045d191e24f3ff598b5e0?pvs=21)|
 ||[Fetch failed](https://www.notion.so/Fetch-failed-148f2d1fd66d80ee8c03f220e40246c3?pvs=21)|
 ||[미디어 서버의 CPU 과부하로 인한 성능 저하](https://www.notion.so/CPU-eadb881d638546eabe87b75b91222c7e?pvs=21)|
 
