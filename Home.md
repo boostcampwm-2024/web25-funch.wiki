@@ -106,9 +106,9 @@
 |📮 FE|🎲 BE|🎈 공통|
 |---|---|---|
 |[React](https://www.notion.so/zzawang/React-e1ed1687898e4c69ae6c2aa63245dc35)|[RTMP](https://www.notion.so/zzawang/RTMP-6095f835c2fd4a1d85b9990aa368a002)|[Npm](https://www.notion.so/zzawang/NPM-vs-Yarn-12ff2d1fd66d8193b1e6fc7c260a48ec)|
-|[Next](https://www.notion.so/Next-fffb31410bc74af18d34d1e1b2f17e36?pvs=21)|[HLS](https://www.notion.so/HLS-3ef850a8af1a478384d29ae08e24eb87?pvs=21)||
-|[Tanstack-query](https://www.notion.so/Tanstack-query-3613c9add85e4fc2b1537241cad0c533?pvs=21)|[Nginx](https://www.notion.so/Nginx-3dcaaea9689e4fde89a135df7c17e3ff?pvs=21)|[TypeScript](https://www.notion.so/zzawang/TypeScript-01006d67d482438b84df88797fa58e45)|
-|[Vitest](https://www.notion.so/Vitest-415e603e125f42c59bd84598fcc4019c?pvs=21)|[NestJS](https://www.notion.so/NestJS-c9dbca4b3a19439dba190d2e4dd9df9f?pvs=21)|[Socket.io](https://www.notion.so/zzawang/Socket-io-794861dea4544b4093bc030667eaa371)|
+|[Next](https://www.notion.so/Next-fffb31410bc74af18d34d1e1b2f17e36?pvs=21)|[HLS](https://www.notion.so/HLS-3ef850a8af1a478384d29ae08e24eb87?pvs=21)|[TypeScript](https://www.notion.so/zzawang/TypeScript-01006d67d482438b84df88797fa58e45)|
+|[Tanstack-query](https://www.notion.so/Tanstack-query-3613c9add85e4fc2b1537241cad0c533?pvs=21)|[Nginx](https://www.notion.so/Nginx-3dcaaea9689e4fde89a135df7c17e3ff?pvs=21)|[Socket.io](https://www.notion.so/zzawang/Socket-io-794861dea4544b4093bc030667eaa371)|
+|[Vitest](https://www.notion.so/Vitest-415e603e125f42c59bd84598fcc4019c?pvs=21)|[NestJS](https://www.notion.so/NestJS-c9dbca4b3a19439dba190d2e4dd9df9f?pvs=21)||
 |[MSW](https://www.notion.so/MSW-bddb68f9d8d24aaf8df34668a21450a4?pvs=21)|[Mysql](https://www.notion.so/Mysql-e519462950f64859867a5f1c79f82eab?pvs=21)|
 ||[TypeORM](https://www.notion.so/TypeORM-7d9fec8d46764ce3a9fb326ee4e08b00?pvs=21)||
 ||[Jest](https://www.notion.so/Jest-fe906eb88f1d4ca5b4823ddf0ab16029?pvs=21)||
