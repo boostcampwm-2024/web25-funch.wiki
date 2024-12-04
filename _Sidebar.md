@@ -25,8 +25,6 @@
 
 ☘️ [트러블 슈팅](https://www.notion.so/127f2d1fd66d80b9975ddd21a4ad3723?pvs=21)
 
-⚡️ [테스트](https://www.notion.so/127f2d1fd66d80e6ab1ad25fbd5390de?pvs=21)
-
 🍱 [학습 정리](https://www.notion.so/127f2d1fd66d8047b765d5a2be9034a5?pvs=21)
 
 🌁 [개발 일지](https://www.notion.so/zzawang/133f2d1fd66d80b8b139f4a522f95df8)
@@ -35,6 +33,6 @@
 
 📈 [인프라 & ERD](https://www.notion.so/zzawang/ERD-e306601ae33341d18e82334cd03d72f0)
 
-🖲️ [Sprint Backlog](https://www.notion.so/Sprint-Backlog-251afe2a567244248b1da1cfc32178ae?pvs=21)
-
 🕹️ [Product Backlog](https://www.notion.so/Product-Backlog-2661d436ffae4049b41847675e076dcc?pvs=21)
+
+🖲️ [Sprint Backlog](https://www.notion.so/Sprint-Backlog-251afe2a567244248b1da1cfc32178ae?pvs=21)
